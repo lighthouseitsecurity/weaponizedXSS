@@ -29,11 +29,28 @@
     *(open developer console and execute following code)*
 
     ```
-    const url = "http://192.168.5.19/administrator/";
-    const req = new XMLHttpRequest();
-    req.open("GET", url, false);
-    req.send(null);
-    console.log("Endpoint: " + url + "\nX-Frame-Options (response header): " + req.getResponseHeader("X-Frame-Options"));
+    fetch(window.location.href)
+      .then(response => {
+        let foundHeader = false;
+        for (const [name, value] of response.headers) {
+          if (name == 'X-Frame-Options'.toLowerCase()) {
+            console.log('[*] X-Frame-Options: ' + value.trim());
+            foundHeader = true;
+          }
+          if (name == 'Content-Security-Policy'.toLowerCase()) {
+            const attributes = value.split(';');
+            for (index in attributes) {
+              if (attributes[index].includes('frame-ancestors')) {
+                console.log('[*] Content-Security-Policy: ' + attributes[index].trim());
+                foundHeader = true;
+              }
+            }
+          }
+        }
+        if (!foundHeader) {
+          console.log('[*] response contains NO headers (i.e. current page is frameable)');
+        }
+      });
     ```
 
     * **NOTE**: default install value: `SAMEORGIN` (vulnerable)
