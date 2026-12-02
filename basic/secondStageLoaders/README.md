@@ -4,7 +4,7 @@
 
 <p align="justify">Although a lot of amazing online resources exist on the topic of XSS, none that i am aware of cover second stage payload loaders in more detail.</p>
 
-* **NOTE**: this is not an exhaustive list - further payload options and options for modifying the payload exist
+* **NOTE**: this is not an exhaustive list - further payload options and options of modifying the payload exist
     * all payloads listed here are proven to work and have been battle-tested on Bug Bounty platforms
     * depending on the scenario, one may work over another
         * overall, in most scenarios, at least one of them works
