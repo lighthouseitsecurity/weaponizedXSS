@@ -24,7 +24,9 @@
     * red teaming
     * bug bounty
 * [**all**] provide end-user IT security education and security awareness trainings to target organization's employees
-* [**iframe login**] set directive for `X-Frame-Options` to `DENY` [1] and directive for `Content-Security-Policy` to `none` [2], or adjust accordingly, for all affected login pages
+* [**iframe login**] for all affected login pages:
+    * set directive of the `X-Frame-Options` HTTP response header to `DENY` [1]
+    * set the `frame-ancestors` directive of the `Content-Security-Policy` HTTP response header's policy to `none` [2], or adjust accordingly
 
 ## References
 
