@@ -17,7 +17,8 @@ In that case, simply navigating to a specific endpoint will trigger payload exec
 
 <p align="justify">This particularly devastating variant of XSS phishing loads the affected web application's login screen and hijacks its authentication logic. This is possible to achieve via (usually unauthenticated) XSS, if the affected web application's login page is "frameable" by the origin application (i.e. by itself).<p>
 
-To further increase the likelyhood of successful exploitation, additional steps can be performed (where applicable) to make the attack appear completely legitimate:
+<p align="justify">To further increase the likelyhood of successful exploitation, additional steps can be performed (where applicable) to make the attack appear completely legitimate:<p>
+
 * clear the cookie jar to remove any cookies from interfering with authentication
 * remove cookie consent popup
 * remove any HTML overlay (e.g. main layer screen darkening, typically related to cookie consent popup)
