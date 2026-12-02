@@ -7,6 +7,8 @@ This payload displays the following information, related to the current page's "
 
 <p align="justify">The obtained information is used to determine whether the current web page can be loaded via an <code>iframe</code> in another web page and, if so, under what conditions.</p>
 
+## Code
+
 ```
 fetch(window.location.href)
   .then(response => {
