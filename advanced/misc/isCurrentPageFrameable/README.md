@@ -1,15 +1,11 @@
 # Is Current Page Frameable?
 
 This payload displays the following information, related to the current page's "frameability":
-* the directive of the `X-Frame-Options` HTTP response header, if applicable
-* the `frame-ancestors` directive of the `Content-Security-Policy` HTTP response header's policy, if applicable
+* the directive of the `X-Frame-Options` HTTP response header [1], if applicable
+* the `frame-ancestors` directive of the `Content-Security-Policy` HTTP response header's policy [2], if applicable
 * a short generic message, if BOTH mentioned headers were NOT present in the HTTP response
 
 The obtained information is used to determine whether the current web page can be loaded via an `iframe` in another web page and, if so, under what conditions.
-
-More information about the mentioned directives:
-* `X-Frame-Options` [1]
-* `Content Security Policy` [2]
 
 ```
 fetch(window.location.href)
@@ -39,4 +35,5 @@ fetch(window.location.href)
 ## References
 
 [1] [https://portswigger.net/web-security/clickjacking#x-frame-options](https://portswigger.net/web-security/clickjacking#x-frame-options)
+
 [2] [https://portswigger.net/web-security/clickjacking#content-security-policy-csp](https://portswigger.net/web-security/clickjacking#content-security-policy-csp)
