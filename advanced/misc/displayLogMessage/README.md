@@ -1,9 +1,9 @@
 # Display Log Message
 
-This payload is a function that displays a provided text message, along with a timestamp, in the web browser's console output.
-The resulting output is in the format `[HH:MM:SS.MLS] text message`.
+<p align="justify">This payload is a function that displays a provided text message, along with a timestamp, in the web browser's console output.<br>
+The resulting output is in the format <code>[HH:MM:SS.MLS] text message</code>.</p>
 
-Even though it does not provide anything else than console output, it provides information that is helpful during exploit development and can make payload debugging, troubleshooting and analysis easier.
+<p align="justify">Even though it does not provide anything else than console output, it provides information that is helpful during exploit development and can make payload debugging, troubleshooting and analysis easier.</p>
 
 ```
 function displayLogMsg(inputLogMsg) {
