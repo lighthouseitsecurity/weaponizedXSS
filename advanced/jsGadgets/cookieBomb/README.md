@@ -4,7 +4,7 @@
 
 <p align="justify">This is achieved by creating multiple junk cookies on the client side with very long values (each below cookie size limit - around 4KB). Once the web browser issues an HTTP request to the affected website/endpoint, along with these cookies, the web server rejects it and responds with the <code>431 Request Header Fields Too Large</code> HTTP status code. Effectively, this denies the web browser access to the requested resource (i.e. causes a DoS condition; client side only).</p>
 
-<p align="justify">The DoS condition persists as long as the junk cookies are stored on the client side. Once the web browser's cache is cleared, the affected resource is accessible again from the client side.</p>
+<p align="justify">The DoS condition persists as long as the junk cookies are stored on the client side. Once they are removed from the web browser's cache, the affected resource will be accessible again from the client side (i.e. from that particular web browser).</p>
 
 Typical use case scenarios:
 * OAuth flow hijacking
