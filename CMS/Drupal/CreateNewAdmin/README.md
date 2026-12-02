@@ -12,11 +12,13 @@
 
 1. [setup exploit] change payload variable values (`createAdminAccDrupal.js`)
 
-    `newAccUser` - username of the user account to be created
+    `newAccountUsername` - username of the user account to be created
 
-    `newAccPass` - password of the user account to be created (**NOTE**: no password requirements)
+    `newAccountPassword` - password of the user account to be created (**NOTE**: no password requirements)
 
-    `drupalRoot` - path to Drupal installation on the target system (e.g. `"/drupal"`)
+    `newAccountTimezone` - timezone of the user account to be created (optional)
+
+    `drupalUriPathWebRoot` - path to Drupal installation on the target system, with trailing backslash (e.g. `"/drupal/"`)
 
 2. [setup exploit] setup web server (to serve the payload)
 
