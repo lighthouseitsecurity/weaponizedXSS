@@ -5,6 +5,8 @@ The resulting output is in the format <code>[HH:MM:SS.MLS] text message</code>.<
 
 <p align="justify">Even though it does not provide anything else than console output, it provides information that is helpful during exploit development and can make payload debugging, troubleshooting and analysis easier.</p>
 
+## Code
+
 ```
 function displayLogMsg(inputLogMsg) {
   function formatTime(inputTimeDigit, inputTotalDigits) {
