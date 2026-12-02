@@ -64,4 +64,4 @@ This allows a variety of attack scenarios:
         * harvest NTLM hashes (to obtain and leverage Windows Active Directory credentials)
         * interact with target user device's LAN
             * perform host discovery/port scanning
-            * further attack (any identified) services
+                * further attack (any identified) services
