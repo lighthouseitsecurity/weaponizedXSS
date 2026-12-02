@@ -5,7 +5,7 @@ This payload displays the following information, related to the current page's "
 * the `frame-ancestors` directive of the `Content-Security-Policy` HTTP response header's policy [2], if applicable
 * a short generic message, if BOTH mentioned headers were NOT present in the HTTP response
 
-The obtained information is used to determine whether the current web page can be loaded via an `iframe` in another web page and, if so, under what conditions.
+<p align="justify">The obtained information is used to determine whether the current web page can be loaded via an <code>iframe</code> in another web page and, if so, under what conditions.</p>
 
 ```
 fetch(window.location.href)
