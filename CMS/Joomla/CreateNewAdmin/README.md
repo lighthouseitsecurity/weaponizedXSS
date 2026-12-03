@@ -12,13 +12,13 @@
 
 1. [setup exploit] change payload variable values (`createAdminAccJoomla.js`)
 
-    `newAccUser` - username of the user account to be created
+    `newAccountUsername` - username of the user account to be created
 
-    `newAccPass` - password of the user account to be created (**NOTE**: minimum password length is 12 characters)
+    `newAccountPassword` - password of the user account to be created (**NOTE**: minimum password length is 12 characters)
 
-    `newAccEmail` - email of the user account to be created
+    `newAccountEmail` - email of the user account to be created
 
-    `joomlaRoot` - path to Joomla installation on the target system (e.g. `"/joomla"`)
+    `joomlaUriPathWebRoot` - path to Joomla installation on the target system, with trailing backslash (e.g. `"/joomla/a"`)
 
 2. [setup exploit] setup web server (to serve the payload)
 
