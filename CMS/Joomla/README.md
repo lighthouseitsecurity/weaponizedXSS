@@ -10,11 +10,11 @@ As of 2026 [2, 3], Joomla:
 
 ### Installed Software
 
-* Joomla 5.3.0
-* PHP 8.3.6
-* MariaDB 10.11.11
-* Apache 2.4.58
-* Ubuntu 24.04.2 LTS
+* Joomla 6.2.2
+* PHP 8.5.4
+* MariaDB 11.8.6
+* Apache 2.4.66
+* Ubuntu 26.04.1 LTS
 * **NOTE**: all default installations
 
 ### Vulnerable Page (`rxss.php`)
