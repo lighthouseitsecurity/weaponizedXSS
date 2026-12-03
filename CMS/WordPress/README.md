@@ -10,11 +10,11 @@ As of 2026 [2, 3], WordPress:
 
 ### Installed Software
 
-* WordPress 6.8
-* PHP 8.3.6
-* MySQL 8.0.41
-* Apache 2.4.58
-* Ubuntu 24.04.2 LTS
+* WordPress 7.1.5
+* PHP 8.5.4
+* MySQL 8.4.13
+* Apache 2.4.66
+* Ubuntu 26.04.1 LTS
 * **NOTE**: all default installations
 
 ### Vulnerable Page (`rxss.php`)
