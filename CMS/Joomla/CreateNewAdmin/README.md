@@ -18,7 +18,7 @@
 
     `newAccountEmail` - email of the user account to be created
 
-    `joomlaUriPathWebRoot` - path to Joomla installation on the target system, with trailing backslash (e.g. `"/joomla/a"`)
+    `joomlaUriPathWebRoot` - path to Joomla installation on the target system, with trailing backslash (e.g. `"/joomla/"`)
 
 2. [setup exploit] setup web server (to serve the payload)
 
