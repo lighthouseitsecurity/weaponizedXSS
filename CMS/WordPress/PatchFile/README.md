@@ -16,11 +16,11 @@
 
 2. [setup exploit] change payload variable values (`patchFileWP.js`)
 
-    `phpBdURL` - URL of PHP backdoor to be installed on target site
+    `phpBdUri` - URI of PHP backdoor to be installed on target site
 
-    `themeName` - WordPress theme name to be patched
+    `wordpressThemeName` - WordPress theme name to be patched
 
-    `wpRoot` - path to WordPress installation on the target system (e.g. `"/wordpress"`)
+    `wordpressUriPathWebRoot` - path to WordPress installation on the target system, with trailing backslash (e.g. `"/wordpress/"`)
 
 3. [setup exploit] setup web server (to serve the payload/backdoor)
 
