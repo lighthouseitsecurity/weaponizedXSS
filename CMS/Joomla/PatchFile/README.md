@@ -12,9 +12,9 @@
 
 1. [setup exploit] change payload variable values (`patchFileJoomla.js`)
 
-    `phpBdURL` - URL of PHP backdoor to be installed on target site
+    `phpBdUri` - URI of PHP backdoor to be installed on target site
 
-    `joomlaRoot` - path to Joomla installation on the target system (e.g. `"/joomla"`)
+    `joomlaUriPathWebRoot` - path to Joomla installation on the target system, with trailing backslash (e.g. `"/joomla/"`)
 
 2. [setup exploit] setup web server (to serve the payload/backdoor)
 
