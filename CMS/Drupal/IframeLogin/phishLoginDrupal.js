@@ -122,7 +122,7 @@ function addIframeToCurrPage() {
             isUserLoggedIn = false;
             displayLogMsg('USER SUCCESSFULLY LOGGED OUT');
           }
-        }, 150);
+        }, 100);
       }
     }
   });
@@ -262,7 +262,6 @@ const drupalUriLogin = window.location.protocol + '//' + window.location.hostnam
 const drupalSessionCookieName = 'SESS' + SHA256(window.location.hostname).slice(0, 32);
 let drupalUriLoginTitle = '';
 const ifrId = 'loginifr';
-const cmsId = '_drup_';
 let usernameElementId = 'edit-name';
 let passwordElementId = 'edit-pass';
 let stolenUsername = '';
