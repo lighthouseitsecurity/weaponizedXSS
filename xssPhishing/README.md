@@ -34,3 +34,8 @@ In that case, simply navigating to a specific endpoint will trigger payload exec
 This results with complete control over the victim user's account, aka Account Take Over (ATO).<p>
 
 <p align="justify">This attack serves as a good example why 2FA/MFA should be mandatory (<b>NOTE</b>: also bypassable, but out of scope here).<p>
+
+The following chapters provide concrete examples for widely-used CMS-es:
+* [Drupal](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/CMS/Drupal/IframeLogin)
+* [Joomla](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/CMS/Joomla/IframeLogin)
+* [WordPress](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/CMS/WordPress/IframeLogin)
