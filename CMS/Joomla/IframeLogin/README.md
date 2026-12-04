@@ -8,7 +8,7 @@
       * upon logout (i.e. login ➔ logout)
     * exploit will remain active until victim's web browsers cache is cleared
   * avoids excessive log spam
-    * exploit exfiltrates credentials only on submit form event (logs both successful and failed authentication attempts)
+    * exploit exfiltrates credentials only upon successful authentication
 
 ## Test Environment
 
@@ -57,9 +57,9 @@
 
 3. [setup exploit] change payload variable values (`phishLoginJoomla.js`)
 
-    `exfilWebServer` - web server URL for credential exfiltration
+    `attVpsExfilCreds` - web server URL for credential exfiltration
 
-    `joomlaRoot` - path to Joomla installation on the target system (e.g. `"/joomla"`)
+    `joomlaUriPathWebRoot` - path to Joomla installation on the target system, with trailing backslash (e.g. `"/joomla/"`)
 
 4. [setup exploit] setup web server (to serve the payload)
 
