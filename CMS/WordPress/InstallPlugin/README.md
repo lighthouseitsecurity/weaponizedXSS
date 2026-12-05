@@ -38,7 +38,7 @@
 
     `pluginUri` - URI of WordPress plugin (containing backdoor) to be installed on target site
 
-    `exfilUri` - URI of attacker-controlled endpoint for plugin name exfilration (**NOTE**: plugin directory name randomly created during its installation)
+    `exfilUri` - URI of attacker-controlled endpoint for plugin name exfilration (**NOTE**: plugin directory name randomly created)
 
     `wordpressUriPathWebRootwpRoot` - path to WordPress installation on the target system, with trailing backslash (e.g. `"/wordpress/"`)
 
