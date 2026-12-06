@@ -49,9 +49,11 @@
 
 3. [setup exploit] change payload variable values (`installModuleJoomla.js`)
 
-    `exploitURL` - URL of Joomla module (containing backdoor) to be installed on target site
+    `moduleUri` - URI of Joomla module (containing backdoor) to be installed on target site
 
-    `joomlaRoot` - path to Joomla installation on the target system (e.g. `"/joomla"`)
+    `joomlaDirectoryPathTemp` - Joomla temporary directory path (`$tmp_path` in `configuration.php`; may need to be brute forced)
+
+    `joomlaUriPathWebRoot` - path to Joomla installation on the target system, with trailing backslash (e.g. `"/joomla/"`)
 
 4. [setup exploit] setup web server (to serve the payload/module)
 
