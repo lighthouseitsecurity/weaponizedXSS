@@ -8,7 +8,6 @@ Typical use case scenarios:
     * web shop
     * web support
     * portal
-(ccphish.js options + names, if any changed 3x total)
     * public web
   * **NOTE**: if possible, leverage additional available functionality of the target web application to make the popup form appear (even) more convincing (e.g. using JavaScript, open the chat widget and display an appropriate phishing message to the victim user and display the form afterwards)
 
