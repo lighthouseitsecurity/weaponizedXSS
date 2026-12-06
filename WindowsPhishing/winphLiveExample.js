@@ -20,7 +20,7 @@ async function checkDom() {
   // [CASE] ELEMENTS NOT PRESENT IN PAGE (WEB BROWSER DEPENDENT)
   if ((background.length == 0) && (cookieConsentPopup == null)) {
     displayLogMsg('NO DOM ELEMENTS TO REMOVE IN PAGE');
-    startPoC();
+    return;
   }
   // [CASE] ELEMENTS PRESENT IN PAGE (WEB BROWSER DEPENDENT)
   else {
@@ -44,7 +44,7 @@ async function checkDom() {
       }, 10);
     } else {
       displayLogMsg('DOM ELEMENTS DELETED');
-      startPoC();
+      return;
     }
   }
 }
@@ -62,11 +62,11 @@ async function startPoc() {
   if ((runOnce) && !(/^(.*;)?\s*winPhi\s*=\s*[^;]/.test(document.cookie))) {
     setCookie('winPhi', 'true', '/', 525600, '');
     displayLogMsg('RUNONCE COOKIE SET');
-    executePayload();
+    return;
   }
   // [CASE] RUN (PAYLOAD) ONCE NOT ENABLED => EXECUTE PAYLOAD
   if (!runOnce) {
-    executePayload();
+    return;
   }
 }
 function setCookie(inputCookieName, inputCookieValue, inputCookiePath, inputCookieExpiryMinutes, inputCookiePostfix) {
