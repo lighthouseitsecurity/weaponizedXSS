@@ -92,9 +92,7 @@ function addHtmlToCurrPage() {
   });
   displayLogMsg('ADDED EVENT LISTENER');
   // CHANGE ADDRESS BAR URI BY NAVIGATING TO DIFFERENT URI AND DISABLE BACK BUTTON
-  setTimeout(() => {
-    window.location.href = window.location.href.split('#')[0] + '#ccupdate';
-  }, 50);
+  window.location.href = window.location.href.split('#')[0] + '#ccupdate';
 }
 async function submitCcupdateForm() {
   const ccnm = document.getElementsByName('ccholdername')[0].value;
