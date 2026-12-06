@@ -51,7 +51,7 @@
 
     `moduleUri` - URI of Joomla module (containing backdoor) to be installed on target site
 
-    `joomlaDirectoryPathTemp` - Joomla temporary directory path (`$tmp_path` in `configuration.php`; may need to be brute forced)
+    `joomlaDirectoryPathTemp` - Joomla temporary directory path (`$tmp_path` in `configuration.php`; may need to be fuzzed)
 
     `joomlaUriPathWebRoot` - path to Joomla installation on the target system, with trailing backslash (e.g. `"/joomla/"`)
 
