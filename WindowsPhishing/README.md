@@ -14,7 +14,7 @@ The payload (`winph.js`) supports the following options:
 
   ```
   ...
-  let bypassCSP = false;
+  const serverRedirect = false;
   ...
   ```
 
@@ -22,7 +22,7 @@ The payload (`winph.js`) supports the following options:
 
   ```
   ...
-  let bypassCSP = true;
+  const serverRedirect = true;
   ...
   ```
 
@@ -30,7 +30,7 @@ The payload (`winph.js`) supports the following options:
 
   ```
   ...
-  let runOnce = true;
+  const runOnce = true;
   ...
   ```
 
@@ -56,14 +56,19 @@ http://testphp.vulnweb.com/listproducts.php?cat=XSS_PAYLOAD_HERE
 
 1. [setup exploit] change payload variable values (`winph.js`; `redir.php`)
 
-    `attWsPhishPath` - exfiltration web server URL (i.e. scheme + FQDN + port + path; use trailing slash)
+    `attVpsPath` - exfiltration web server base URI with path (i.e. scheme + FQDN + port + path; use trailing slash)
 
-    `bypassCSP` - use/do not use CSP bypass (true/false)
+    `attVpsPathinfoRedirect` - module for redirecting request
+
+    `attVpsPathinfoExfilCreds` - module for exfiltrating credentials
+
+    `serverRedirect` - use/do not use CSP bypass (true/false)
 
     `runOnce` - execute payload only once (true/false)
 
     `url` - exfiltration web server URL
 
+attWsPhishPath
 2. [setup exploit] setup web server (to serve the payload/redirector)
 
 3. [social engineering attack] victim user clicks link
