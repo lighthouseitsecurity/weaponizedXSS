@@ -1,3 +1,3 @@
-# Client-Side JavaScript Gadgets and Chained Attacks
+# Advanced Payloads
 
 This chapter documents advanced JavaScript XSS payloads.
