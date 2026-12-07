@@ -59,8 +59,8 @@ http://testphp.vulnweb.com
 <p align="center">
   <kbd>
     <picture>
-      <source media="" srcset="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/advanced/jsGadgets/cookieBomb/screenshots/cookieBomb_-_endpoint_DoS_-_1-1.png">
-      <img src="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/advanced/jsGadgets/cookieBomb/screenshots/cookieBomb_-_endpoint_DoS_-_1-1.png">
+      <source media="" srcset="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/02_advanced/01_jsGadgets/02_cookieBomb/01_screenshots/cookieBomb_-_endpoint_DoS_-_1-1.png">
+      <img src="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/02_advanced/01_jsGadgets/02_cookieBomb/01_screenshots/cookieBomb_-_endpoint_DoS_-_1-1.png">
     </picture>
   </kbd>
 </p>
