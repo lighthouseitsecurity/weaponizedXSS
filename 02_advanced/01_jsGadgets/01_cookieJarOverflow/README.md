@@ -62,8 +62,8 @@ http://testphp.vulnweb.com/login.php
 <p align="center">
   <kbd>
     <picture>
-      <source media="" srcset="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/advanced/jsGadgets/cookieJarOverflow/screenshots/cookieJarOverflow_-_logout_-_1-1.png">
-      <img src="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/advanced/jsGadgets/cookieJarOverflow/screenshots/cookieJarOverflow_-_logout_-_1-1.png">
+      <source media="" srcset="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/02_advanced/01_jsGadgets/01_cookieJarOverflow/01_screenshots/cookieJarOverflow_-_logout_-_1-1.png">
+      <img src="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/02_advanced/01_jsGadgets/01_cookieJarOverflow/01_screenshots/cookieJarOverflow_-_logout_-_1-1.png">
     </picture>
   </kbd>
 </p>
