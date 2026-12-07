@@ -1,3 +1,5 @@
+# Technical Impact
+
 <p align="justify">This chapter documents the <b>technical impact</b> of an XSS vulnerability (<b>NOTE</b>: differs from business impact).</p>
 
 <p align="justify">I remember, some time ago, discussing this topic with colleagues and consistently encountering the same answer to the question <b>"What can you (actually) do with XSS?"</b>.<br>
@@ -14,7 +16,7 @@ In other words, it is not perfect, but provides a good general overview of what 
 <p align="justify">Note that the list covers general options, some of which may be relevant (and some not), depending on the tested web application.<br>
 Also, it should not be followed blindly. Instead, focus should be put on understanding the target environment, analyzing all of its functionalities and then adapting to it, according to the client's threat model/priorities.</p>
 
-## TECHNICAL IMPACT
+## Overview
 
 Successful exploitation of the identified vulnerability allows:
 * execution of arbitrary JavaScript code, within target user's context (i.e. target user account's session with target web application)
