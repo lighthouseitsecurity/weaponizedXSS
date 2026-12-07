@@ -88,8 +88,8 @@
 <p align="center">
   <kbd>
     <picture>
-      <source media="" srcset="https://github.com/lighthouseitsecurity/weaponizedXSS/raw/main/CMS/Drupal/IframeLogin/screenshots/Drupal_-_iframe_login_-_1-1.png">
-      <img src="https://github.com/lighthouseitsecurity/weaponizedXSS/raw/main/CMS/Drupal/IframeLogin/screenshots/Drupal_-_iframe_login_-_1-1.png">
+      <source media="" srcset="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/03_3rdPartySoftware/01_CMS/01_Drupal/02_iframeLogin/01_screenshots/Drupal_-_iframe_login_-_1-1.png">
+      <img src="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/03_3rdPartySoftware/01_CMS/01_Drupal/02_iframeLogin/01_screenshots/Drupal_-_iframe_login_-_1-1.png">
     </picture>
   </kbd>
 </p>
