@@ -1,6 +1,6 @@
 # Recommendations
 
-<p align="justify">This section is included to provide an overview of recommended countermeasures for addressing security risks, related to documented XSS payloads.<p>
+<p align="justify">This chapter documents recommended countermeasures for addressing security risks, related to covered XSS payloads.<p>
 
 * [**all**] perform periodic technical IT security assessments of target organization's external and internal web applications
   * depending on the current security maturity level and available resources of the target organization, the following assessments should be considered:
