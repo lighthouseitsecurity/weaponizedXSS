@@ -125,7 +125,7 @@
         * at this point, within victim user's web browser, gained JavaScript code execution in context of attacker's user account
         * next step is to obtain victim user account context (i.e. get victim user to log back into web application)
 
-4. log victim user out of web application (to lose authenticated (attacker user account) context and indirectly force victim user to log in back again, using own credentials) - [cookie jar overflow](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/advanced/jsGadgets/cookieJarOverflow)
+4. log victim user out of web application (to lose authenticated (attacker user account) context and indirectly force victim user to log in back again, using own credentials) - [cookie jar overflow](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/02_advanced/01_jsGadgets/01_cookieJarOverflow)
 
     (**self-XSS payload**)
 
