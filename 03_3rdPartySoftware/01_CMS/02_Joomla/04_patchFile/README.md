@@ -31,9 +31,10 @@
     ```
 
     * **NOTES**:
-      * `192.168.5.19` - target Joomla site
-      * `192.168.5.5` - web server hosting the payload
-      * when fetching backdoor from attacker's web server, the request to `bd.txt` will contain `jformFilename` in the URI query (contains path required for RCE)
+        * `192.168.5.19` - target Joomla site
+        * `192.168.5.5` - web server hosting the payload
+        * when fetching backdoor from attacker's web server, the request to `bd.txt` will contain `jformFilename` in the URI query
+            * contains path required for RCE
 
 5. [post exploit] execute OS command
 
