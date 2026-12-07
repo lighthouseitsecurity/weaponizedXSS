@@ -98,7 +98,7 @@ function addIframeToCurrPage() {
       // [CASE] USER IS NOT LOGGED IN
       if (!isUserLoggedIn) {
         // [CASE] CURRENT URI OF IFRAME IS LOGIN PAGE
-        if (iframeCurrentUri == drupalUriLogin) {
+        if (iframeCurrentUri.split('?')[0] == drupalUriLogin) {
           displayLogMsg('USER IS NOT LOGGED IN AND CURRENT URI OF IFRAME IS LOGIN PAGE');
           // KEEP MONITORING USER LOGIN INPUT ACTIVITY
           displayLogMsg('STARTING TO MONITOR USER ACTIVITY - UNAUTHENTICATED');
