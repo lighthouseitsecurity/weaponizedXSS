@@ -21,6 +21,6 @@ This results with complete control over the victim user's account, aka Account T
 <p align="justify">This attack serves as a good example why 2FA/MFA should be mandatory (<b>NOTE</b>: also bypassable, but out of scope here).<p>
 
 The following chapters provide concrete examples for widely-used CMS-es:
-* [Drupal](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/CMS/Drupal/IframeLogin)
-* [Joomla](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/CMS/Joomla/IframeLogin)
-* [WordPress](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/CMS/WordPress/IframeLogin)
+* [Drupal](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/03_3rdPartySoftware/01_CMS/01_Drupal/02_iframeLogin)
+* [Joomla](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/03_3rdPartySoftware/01_CMS/02_Joomla/02_iframeLogin)
+* [WordPress](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/03_3rdPartySoftware/01_CMS/03_WordPress/02_iframeLogin)
