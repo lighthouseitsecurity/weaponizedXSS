@@ -47,8 +47,8 @@
 <p align="center">
   <kbd>
     <picture>
-      <source media="" srcset="https://github.com/lighthouseitsecurity/weaponizedXSS/raw/main/CMS/Joomla/CreateNewAdmin/screenshots/Joomla_-_create_new_admin_-_1-1.png">
-      <img src="https://github.com/lighthouseitsecurity/weaponizedXSS/raw/main/CMS/Joomla/CreateNewAdmin/screenshots/Joomla_-_create_new_admin_-_1-1.png">
+      <source media="" srcset="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/03_3rdPartySoftware/01_CMS/02_Joomla/01_createNewAdmin/01_screenshots/Joomla_-_create_new_admin_-_1-1.png">
+      <img src="https://raw.githubusercontent.com/lighthouseitsecurity/weaponizedXSS/refs/heads/main/03_3rdPartySoftware/01_CMS/02_Joomla/01_createNewAdmin/01_screenshots/Joomla_-_create_new_admin_-_1-1.png">
     </picture>
   </kbd>
 </p>
