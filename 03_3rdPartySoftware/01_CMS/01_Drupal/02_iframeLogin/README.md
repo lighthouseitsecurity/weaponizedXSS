@@ -12,11 +12,11 @@
 
 ## Test Environment
 
-### Web Browsers (20250426)
+### Web Browsers (20261207)
 
-* [x] Mozilla Firefox 137.0.2 (64-bit)
-* [x] Google Chrome 135.0.7049.115 (64-bit)
-* [x] Microsoft Edge 135.0.3179.98 (64-bit)
+* [x] Mozilla Firefox 161.0.1 (64-bit)
+* [x] Google Chrome 158.0.8127.108 (64-bit)
+* [x] Microsoft Edge 158.0.4370.61 (64-bit)
 
 ## Exploitation Steps
 
