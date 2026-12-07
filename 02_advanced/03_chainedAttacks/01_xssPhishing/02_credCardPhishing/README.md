@@ -45,11 +45,11 @@ The payload (`phishCc.js`) supports the following options:
 
 ## Test Environment
 
-### Web Browsers (20250806)
+### Web Browsers (20261207)
 
-* [x] Mozilla Firefox 141.0.2 (64-bit)
-* [x] Google Chrome 139.0.7258.67 (64-bit)
-* [x] Microsoft Edge 138.0.3351.121 (64-bit)
+* [x] Mozilla Firefox 161.0.1 (64-bit)
+* [x] Google Chrome 158.0.8127.108 (64-bit)
+* [x] Microsoft Edge 158.0.4370.61 (64-bit)
 
 ### Vulnerable Page
 
