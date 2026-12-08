@@ -33,6 +33,10 @@ fetch(window.location.href)
     }
   });
 ```
+* bookmarklet version
+```
+javascript:fetch(window.location.href).then(response=>{let foundHeader=false;let output='';for(const [name,value] of response.headers){if(name=='X-Frame-Options'.toLowerCase()){output+=('[*] X-Frame-Options: '+value.trim()+'\n');foundHeader=true;}if (name == 'Content-Security-Policy'.toLowerCase()){const attributes=value.split(';');for(index in attributes){if(attributes[index].includes('frame-ancestors')){output+=('[*] Content-Security-Policy: '+attributes[index].trim()+'\n');foundHeader=true;}}}}if(!foundHeader){output+=('[*] response contains NO headers (i.e. current page is frameable)');}alert(output);});
+```
 
 ## References
 
