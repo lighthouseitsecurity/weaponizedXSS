@@ -1,8 +1,9 @@
 # Recommendations
 
-<p align="justify">This chapter documents recommended countermeasures for addressing security risks, related to covered XSS payloads.<p>
+<p align="justify">This chapter documents the recommended countermeasures for addressing security risks, related to all payloads documented throughout this repository.<p>
 
-* [**all**] perform periodic technical IT security assessments of target organization's external and internal web applications
+It is recommended to take the following actions:
+* [**all**] perform periodic technical IT security assessments of all target organization's external and internal web applications
   * depending on the current security maturity level and available resources of the target organization, the following assessments should be considered:
     * penetration test
     * source code review
@@ -10,7 +11,7 @@
     * bug bounty
 * [**all**] provide end-user IT security education and security awareness trainings to target organization's employees
 * [**iframe login**] for all affected login pages:
-    * set directive of the `X-Frame-Options` HTTP response header to `DENY` [1]
+    * set the directive of the `X-Frame-Options` HTTP response header to `DENY` [1]
     * set the `frame-ancestors` directive of the `Content-Security-Policy` HTTP response header's policy to `none`, or adjust accordingly [2]
 
 ## References
