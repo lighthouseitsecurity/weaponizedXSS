@@ -1,4 +1,4 @@
-# [authn] Patch File (RCE)
+# [AUTHN] Patch File (RCE)
 
 ## Test Environment
 
@@ -16,7 +16,7 @@
 
 2. [setup exploit] change payload variable values (`patchFileWP.js`)
 
-    `phpBdUri` - URI of PHP backdoor to be installed on target site
+    `phpBdUri` - URI of PHP backdoor, to be installed on target site
 
     `wordpressThemeName` - WordPress theme name to be patched
 
@@ -54,7 +54,7 @@
 
 ## Screenshot
 
-* **NOTE**: the screenshot covers steps 2 to 6 from the "Exploitation Steps" chapter
+* **NOTE**: the screenshot covers steps 2 to 6 from the "Exploitation Steps" section
 
 <p align="center">
   <kbd>
