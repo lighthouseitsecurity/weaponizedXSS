@@ -1,6 +1,6 @@
 # Drupal
 
-Drupal [1] is a free and open-source web CMS written in PHP.
+Drupal [1] is a free and open-source web CMS, written in PHP.
 
 As of 2026 [2, 3], Drupal:
 * holds a **0.9% market share** for CMS-powered websites (0.6% of all websites)
@@ -27,7 +27,7 @@ As of 2026 [2, 3], Drupal:
 
 ### Authenticated XSS (administrative privileges)
 
-* [ATO] Create New Admin User
+* Create New Admin User (ATO)
 * **NOTES**:
   * as of versions 10.4 and 11, the file upload via URL functionality was removed from Drupal (i.e. "install module" attack vector not available) [4]
   * Drupal has no built-in PHP code editor installed (i.e. "patch file" attack vector not available)
@@ -35,7 +35,7 @@ As of 2026 [2, 3], Drupal:
 
 ### Unauthenticated XSS
 
-* [Phish] Iframe Login Page
+* iframe Login Page (Phish)
 
 ## References
 
