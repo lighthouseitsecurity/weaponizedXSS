@@ -17,7 +17,7 @@
 <p align="justify">Upon successful user authentication, the payload obtains the user-provided username and password and exfiltrates them to the attacker's web server.<p>
 
 <p align="justify">Once the attacker has obtained the stolen credentials, it is just a matter of navigating to the login page and authenticating with them.<br>
-This results with gaining control over the victim user's account, aka Account Take Over (ATO).<p>
+This results with gaining control over the target user's account, aka Account Take Over (ATO).<p>
 
 <p align="justify">This attack serves as a good example why 2FA/MFA should be mandatory (<b>NOTE</b>: also bypassable, but out of scope here).<p>
 
