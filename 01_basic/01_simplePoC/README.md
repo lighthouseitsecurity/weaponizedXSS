@@ -2,13 +2,13 @@
 
 <p align="justify">This chapter covers an important topic, related to confirming the existence and exploitability of an XSS vulnerability - providing a simple technical Proof of Concept (PoC).</p>
 
-<p align="justify">For this purpose, for a long time across the technical IT security industry, <b><code>alert(1)</code></b> has been used, almost exclusively. As already <b>explained by LiveOverflow [1]</b> in detail, this is a <b>bad practice</b> and <b>should be avoided</b>.</p>
+<p align="justify">For this purpose, for a long time across the technical IT security industry, <b><code>alert(1)</code></b> has been used, almost exclusively. As already <b>explained by LiveOverflow</b> in detail [1], this is a <b>bad practice</b> and <b>should be avoided</b>.</p>
 
-<p align="justify">The payloads documented here provide ready-to-use alternatives, which address the mentioned issue. All of them execute both <b><code>document.domain</code></b> and <b><code>window.origin</code></b>, to provide full context (using <b><code>document.domain</code></b> it is possible to relax the Same-Origin Policy (SOP) [2], so these values may be different).</p>
+<p align="justify">The payloads documented here provide ready-to-use alternatives, which address the mentioned issue. All of them execute both <b><code>document.domain</code></b> and <b><code>window.origin</code></b>, to provide full context (<b>NOTE</b>: using <b><code>document.domain</code></b> it is possible to relax the Same-Origin Policy (SOP) [2], so these values may be different).</p>
 
 * **NOTE**: this is not an exhaustive list - further options of modifying the payload exist
     * the payloads listed here serve the purpose of providing a proven fast and simple PoC for reporting XSS vulnerabilities (e.g. via Bug Bounty platforms)
-        * any additional impact is to be demonstrated via additional PoC(s) (i.e. these one serve only as a quick check that the vulnerability exists on the affected web application - to pass initial triage)
+        * any additional impact is to be demonstrated via additional PoC(s) (i.e. these serve only as a quick check to confirm that the vulnerability exists on the affected web application, to pass initial triage)
     * depending on the scenario, one may work over another
         * overall, in most scenarios, at least one of them works
             * if not, explore available options for "saying the same in a different way" (i.e. adapt to target environment)
