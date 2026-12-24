@@ -1,4 +1,4 @@
-# [unauthn] Iframe Login Page (Phish)
+# [UNAUTHN] Iframe Login Page (Phish)
 
 * **NOTES**:
   * stealthy
@@ -6,7 +6,9 @@
     * exploit stays active:
       * upon failed login
       * upon logout (i.e. login ➔ logout)
-    * exploit will remain active until victim's web browsers cache is cleared
+    * exploit will remain active until either:
+      * URI of current window (containing iframe) is changed
+      * victim's web browsers cache is cleared
   * avoids excessive log spam
     * exploit exfiltrates credentials only upon successful authentication
 
@@ -24,7 +26,7 @@
 
     http://192.168.5.10
 
-2. [test target login page] confirm target login is iframe-able
+2. [test target login page] confirm target login is "frameable"
 
     *(open developer console and execute following code)*
 
@@ -83,7 +85,7 @@
 
 ## Screenshot
 
-* **NOTE**: the screenshot covers steps 3 to 6 from the "Exploitation Steps" chapter
+* **NOTE**: the screenshot covers steps 3 to 6 from the "Exploitation Steps" section
 
 <p align="center">
   <kbd>
