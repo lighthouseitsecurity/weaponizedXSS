@@ -1,4 +1,4 @@
-# [authn] Create New Admin User (ATO)
+# [AUTHN] Create New Admin User (ATO)
 
 ## Test Environment
 
@@ -42,7 +42,7 @@
 
 ## Screenshot
 
-* **NOTE**: the screenshot covers steps 1 to 4 from the "Exploitation Steps" chapter
+* **NOTE**: the screenshot covers steps 1 to 4 from the "Exploitation Steps" section
 
 <p align="center">
   <kbd>
