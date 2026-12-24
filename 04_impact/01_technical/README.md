@@ -1,9 +1,9 @@
 # Technical Impact
 
-<p align="justify">This chapter documents the <b>technical impact</b> of an XSS vulnerability (<b>NOTE</b>: differs from business impact).</p>
+<p align="justify">This chapter documents the <b>technical impact</b> of an XSS vulnerability (<b>NOTE</b>: differs from <a href="https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/04_impact/02_business">business impact</a>).</p>
 
 <p align="justify">I remember, some time ago, discussing this topic with colleagues and consistently encountering the same answer to the question <b>"What can you (actually) do with XSS?"</b>.<br>
-The answer was always somewhere along "<i>(why are you even asking this question) ...  well... (preparing to instantly provide an obvious list to this (deceptively) simple question) ... (thinking) ... (thinking some more) ... (realizing that the answer to the question is actually not that simple) ... (dramatic pause) ... (what kind of (dumb) question is that, kind of reaction) ... (obviously annoyed by the question) ...<b>ANYTHING!!1!</b></i>". :)<br>
+The answer was always somewhere along "<i>(why are you even asking this question) ...  well... (preparing to instantly provide an obvious list to this (deceptively) simple question) ... (thinking) ... (thinking some more) ... (realizing that the answer to the question is actually not that simple) ... (dramatic pause) ... ("what kind of (dumb) question is that" kind of reaction) ... (obviously annoyed by the question) ... <b>ANYTHING!!1!</b></i>". :)<br>
 The point being here is that everyone (including myself) was generally aware of the potential of XSS but was, surprisingly, not able to provide a comprehensive list of most/all concrete actions/attack vectors that were possible to achieve via XSS. Always bits and pieces - never the whole mosaic.</p>
 
 <p align="justify">Since no online resource, i was aware of, provided such a list, i decided to make one.</p>
