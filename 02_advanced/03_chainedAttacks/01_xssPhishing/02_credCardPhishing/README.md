@@ -1,13 +1,13 @@
-# [unauthn] Credit Card Update Form (Phish)
+# [UNAUTHN/AUTHN] Credit Card Update Form (Phish)
 
-<p align="justify">This payload adds HTML code as an overlay to the target web page (containing the XSS vulnerability). The code displays a Credit Card Update popup form. If blended in the application's context sufficiently, once they encounter such a prompt, most users have a (proven) tendency to blindly provide it requested information (which contributes to a higher success rate of such phishing attacks).</p>
+<p align="justify">This payload adds HTML code as an overlay to the target web page (containing the XSS vulnerability). The code displays a Credit Card Update popup form. If blended in the application's context sufficiently, once they encounter such a prompt, most users have a (proven) tendency to blindly provide the requested information (i.e. results with a higher success rate, compared to standard phishing attacks).</p>
 
 Typical use case scenarios:
 * external network perspective (Internet)
   * B2C website
     * web shop
     * web support
-    * portal
+    * web portal
     * public web
   * **NOTE**: if possible, leverage additional available functionality of the target web application to make the popup form appear (even) more convincing (e.g. using JavaScript, open the chat widget and display an appropriate phishing message to the victim user and display the form afterwards)
 
@@ -29,7 +29,7 @@ The payload (`phishCc.js`) supports the following options:
   ...
   ```
 
-* run payload once - sets a cookie, once payload is executed; used to prevent further payload executions (i.e. popup appears only once)
+* run payload once - sets a cookie, once payload is executed (used to prevent further payload executions; i.e. popup appears only once)
 
   ```
   ...
@@ -61,6 +61,7 @@ http://testphp.vulnweb.com/listproducts.php?cat=XSS_PAYLOAD_HERE
 
     * change logo (image + displayed dimensions)
     * modify CSS (scenario dependent)
+    * leverage any additional functionality (e.g. chat widget)
 
 3. [setup exploit] change payload variable values (`phishCc.js`; `redir.php`)
 
@@ -70,9 +71,9 @@ http://testphp.vulnweb.com/listproducts.php?cat=XSS_PAYLOAD_HERE
 
     `attVpsPathinfoExfilCc` - module for exfiltrating credit card data
 
-    `serverRedirect` - use/do not use CSP bypass (true/false)
+    `serverRedirect` - use/do not use CSP bypass (`true`/`false`)
 
-    `runOnce` - execute payload only once (true/false)
+    `runOnce` - execute payload only once (`true`/`false`)
 
     `url` - exfiltration web server URL
 
@@ -96,7 +97,7 @@ http://testphp.vulnweb.com/listproducts.php?cat=XSS_PAYLOAD_HERE
 
 ## Screenshots
 
-* **NOTE**: the screenshot covers steps 2 to 5 from the "Exploitation Steps" chapter
+* **NOTE**: the screenshot covers steps 2 to 5 from the "Exploitation Steps" section
 
 <p align="center">
   <kbd>
@@ -107,7 +108,7 @@ http://testphp.vulnweb.com/listproducts.php?cat=XSS_PAYLOAD_HERE
   </kbd>
 </p>
 
-* [web browser rendering] Mozilla FireFox
+* [web browser rendering] Mozilla Firefox
 
 <p align="center">
   <kbd>
