@@ -1,10 +1,10 @@
-# [unauthn] Windows Authentication Prompt (Phish)
+# [UNAUTHN] Windows Authentication Prompt (Phish)
 
-<p align="justify">This payload adds HTML code as an overlay to the target web page (containing the XSS vulnerability). The code displays the dreaded Windows Authentication prompt popup window. The overlay creates the illusion that the operating system spawned the prompt. Once they encounter such an authentication prompt, most users have a (proven) tendency to blindly provide it credentials (which contributes to a higher success rate of such phishing attacks).</p>
+<p align="justify">This payload adds HTML code as an overlay to the target web page (containing the XSS vulnerability). The code displays the dreaded Windows Authentication prompt popup window. The overlay creates the illusion that the operating system spawned the prompt. Once they encounter such an authentication prompt, most users have a (proven) tendency to blindly provide the requested information.</p>
 
 Typical use case scenarios:
 * external network perspective (Internet)
-  * public web application which uses Windows Authentication (e.g. Outlook Web Access) without 2FA/MFA
+  * public scope which uses Windows Authentication (e.g. Outlook Web Access) without 2FA/MFA
 * internal network perspective (LAN)
   * Windows Active Directory environments (**NOTE**: no web application requirements)
 
@@ -26,7 +26,7 @@ The payload (`phishWin.js`) supports the following options:
   ...
   ```
 
-* run payload once - sets a cookie, once payload is executed; used to prevent further payload executions (i.e. popup appears only once)
+* run payload once - sets a cookie, once payload is executed (used to prevent further payload executions; i.e. popup appears only once)
 
   ```
   ...
@@ -62,9 +62,9 @@ http://testphp.vulnweb.com/listproducts.php?cat=XSS_PAYLOAD_HERE
 
     `attVpsPathinfoExfilCreds` - module for exfiltrating credentials
 
-    `serverRedirect` - use/do not use CSP bypass (true/false)
+    `serverRedirect` - use/do not use CSP bypass (`true`/`false`)
 
-    `runOnce` - execute payload only once (true/false)
+    `runOnce` - execute payload only once (`true`/`false`)
 
     `url` - exfiltration web server URL
 
@@ -88,7 +88,7 @@ http://testphp.vulnweb.com/listproducts.php?cat=XSS_PAYLOAD_HERE
 
 ## Screenshots
 
-* **NOTE**: the screenshot covers steps 1 to 4 from the "Exploitation Steps" chapter
+* **NOTE**: the screenshot covers steps 1 to 4 from the "Exploitation Steps" section
 
 <p align="center">
   <kbd>
@@ -99,7 +99,7 @@ http://testphp.vulnweb.com/listproducts.php?cat=XSS_PAYLOAD_HERE
   </kbd>
 </p>
 
-* [web browser rendering] Mozilla FireFox
+* [web browser rendering] Mozilla Firefox
 
 <p align="center">
   <kbd>
