@@ -1,4 +1,4 @@
-# [authn] Install Plugin (RCE)
+# [AUTHN] Install Plugin (RCE)
 
 ## Test Environment
 
@@ -36,9 +36,9 @@
 
 3. [setup exploit] change payload variable values (`installPluginWP.js`)
 
-    `pluginUri` - URI of WordPress plugin (containing backdoor) to be installed on target site
+    `pluginUri` - URI of WordPress plugin (containing backdoor), to be installed on target site
 
-    `exfilUri` - URI of attacker-controlled endpoint for plugin name exfilration (**NOTE**: plugin directory name randomized during plugin install)
+    `exfilUri` - URI of attacker-controlled endpoint for plugin name exfiltration (**NOTE**: plugin directory name randomized during plugin install)
 
     `wordpressUriPathWebRootwpRoot` - path to WordPress installation on the target system, with trailing backslash (e.g. `"/wordpress/"`)
 
@@ -78,7 +78,7 @@
 
 ## Screenshot
 
-* **NOTE**: the screenshot covers steps 1 to 8 from the "Exploitation Steps" chapter
+* **NOTE**: the screenshot covers steps 1 to 8 from the "Exploitation Steps" section
 
 <p align="center">
   <kbd>
