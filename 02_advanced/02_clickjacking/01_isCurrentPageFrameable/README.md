@@ -1,4 +1,4 @@
-# Is Current Page Frameable?
+# [TEST] Is Current Page Frameable?
 
 This payload displays the following information, related to the current page's "frameability":
 * the directive of the `X-Frame-Options` HTTP response header [1], if applicable
@@ -9,6 +9,7 @@ This payload displays the following information, related to the current page's "
 
 ## Code
 
+* console version
 ```
 fetch(window.location.href)
   .then(response => {
