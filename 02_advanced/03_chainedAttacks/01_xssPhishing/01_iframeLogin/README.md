@@ -9,7 +9,7 @@
 * remove cookie consent popup
 * remove any HTML overlay (e.g. top layer screen darkening, typically related to cookie consent popup)
 * change the address bar to match the login URI
-* change the title of the current window to match the title of the login URI
+* change the title of the current window to match the title of the login page
 * full screen the iframe, with no border
 
 <p align="justify">Overall, once the payload loads the login screen via the iframe as described, it looks exactly like the original login page (<b>NOTE</b>: no page cloning involved - the iframe loads the actual login page).<p>
