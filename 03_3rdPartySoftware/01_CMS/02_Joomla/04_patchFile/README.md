@@ -1,4 +1,4 @@
-# [authn] Patch File (RCE)
+# [AUTHN] Patch File (RCE)
 
 ## Test Environment
 
@@ -12,7 +12,7 @@
 
 1. [setup exploit] change payload variable values (`patchFileJoomla.js`)
 
-    `phpBdUri` - URI of PHP backdoor to be installed on target site
+    `phpBdUri` - URI of PHP backdoor, to be installed on target site
 
     `joomlaUriPathWebRoot` - path to Joomla installation on the target system, with trailing backslash (e.g. `"/joomla/"`)
 
@@ -50,7 +50,7 @@
 
 ## Screenshot
 
-* **NOTE**: the screenshot covers steps 1 to 5 from the "Exploitation Steps" chapter
+* **NOTE**: the screenshot covers steps 1 to 5 from the "Exploitation Steps" section
 
 <p align="center">
   <kbd>
