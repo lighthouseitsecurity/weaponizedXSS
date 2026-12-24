@@ -1,3 +1,3 @@
 # Client-Side JavaScript Chained Attacks
 
-This chapter documents client-side XSS-related chained attacks.
+This chapter documents XSS-related client-side chained attacks.
