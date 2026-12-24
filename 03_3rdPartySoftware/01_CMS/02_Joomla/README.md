@@ -1,6 +1,6 @@
 # Joomla
 
-Joomla [1] is a free and open-source CMS written in PHP.
+Joomla [1] is a free and open-source CMS, written in PHP.
 
 As of 2026 [2, 3], Joomla:
 * holds a **1.6% market share** for CMS-powered websites (1.1% of all websites)
@@ -27,13 +27,13 @@ As of 2026 [2, 3], Joomla:
 
 ### Authenticated XSS (administrative privileges)
 
-* [ATO] Create New Admin User
-* [RCE] Install Module
-* [RCE] Patch File - template `error.php`
+* Create New Admin User (ATO)
+* Install Module (RCE)
+* Patch File (RCE) - template `error.php`
 
 ### Unauthenticated XSS
 
-* [Phish] Iframe Login Page
+* iframe Login Page (Phish)
 
 ## References
 
