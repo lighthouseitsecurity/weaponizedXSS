@@ -1,6 +1,6 @@
 # WordPress
 
-WordPress [1] is a free and open-source CMS written in PHP.
+WordPress [1] is a free and open-source CMS, written in PHP.
 
 As of 2026 [2, 3], WordPress:
 * holds a **58.3% market share** for CMS-powered websites (39.6% of all websites)
@@ -27,13 +27,13 @@ As of 2026 [2, 3], WordPress:
 
 ### Authenticated XSS (administrative privileges)
 
-* [ATO] Create New Admin User
-* [RCE] Install Plugin 
-* [RCE] Patch File - theme `function.php`
+* Create New Admin User (ATO)
+* Install Plugin (RCE)
+* Patch File (RCE) - theme `function.php`
 
 ### Unauthenticated XSS
 
-* [Phish] Iframe Login Page
+* iframe Login Page (Phish)
 
 ## References
 
