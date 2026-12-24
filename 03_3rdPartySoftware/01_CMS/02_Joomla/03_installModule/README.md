@@ -1,4 +1,4 @@
-# [authn] Install Module (RCE)
+# [AUTHN] Install Module (RCE)
 
 ## Test Environment
 
@@ -49,7 +49,7 @@
 
 3. [setup exploit] change payload variable values (`installModuleJoomla.js`)
 
-    `moduleUri` - URI of Joomla module (containing backdoor) to be installed on target site
+    `moduleUri` - URI of Joomla module (containing backdoor), to be installed on target site
 
     `joomlaDirectoryPathTemp` - Joomla temporary directory path (`$tmp_path` in `configuration.php`; may need to be fuzzed)
 
@@ -85,7 +85,7 @@
 
 ## Screenshot
 
-* **NOTE**: the screenshot covers steps 1 to 7 from the "Exploitation Steps" chapter
+* **NOTE**: the screenshot covers steps 1 to 7 from the "Exploitation Steps" section
 
 <p align="center">
   <kbd>
