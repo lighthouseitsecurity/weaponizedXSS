@@ -40,7 +40,7 @@ async function checkDom() {
     if ((!backgroundDeleted) || (!cookieConsentPopupDeleted)) {
       displayLogMsg('DOM ELEMENTS NOT DELETED => REPEATING CHECK');
       setTimeout(() => {
-        checkDOM();
+        checkDom();
       }, 10);
     } else {
       displayLogMsg('DOM ELEMENTS DELETED');
