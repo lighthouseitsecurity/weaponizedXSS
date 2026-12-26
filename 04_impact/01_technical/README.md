@@ -13,7 +13,7 @@ Some categories overlap and can be rearranged differently (this one makes most s
 It is (and will be) work in progress.<br>
 In other words, it is not perfect, but provides a good general overview of what can be done with XSS.</p>
 
-<p align="justify">Note that the list covers general options, some of which may be relevant (and some not), depending on the tested web application.<br>
+<p align="justify">Note that the list covers general options, some of which may be applicable/relevant (and some not), depending on the tested web application.<br>
 Also, it should not be followed blindly. Instead, focus should be put on understanding the target environment, analyzing all of its functionalities and then adapting to it, according to the client's threat model/priorities.</p>
 
 ## Overview
