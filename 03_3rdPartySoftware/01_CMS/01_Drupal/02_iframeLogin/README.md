@@ -26,7 +26,7 @@
 
     http://192.168.5.17
 
-2. [test target login page] confirm target login is "frameable"
+2. [test target login page] confirm target login is ["frameable"](https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/02_advanced/02_clickjacking/01_isCurrentPageFrameable)
 
     *(open developer console and execute following code)*
 
