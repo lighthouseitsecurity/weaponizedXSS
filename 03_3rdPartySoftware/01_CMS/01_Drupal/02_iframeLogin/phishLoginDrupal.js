@@ -99,7 +99,7 @@ function addIframeToCurrPage() {
       }
       // [CASE] USER IS NOT LOGGED IN
       if (!isUserLoggedIn) {
-        // [CASE] POST-AUTHENTICATION SESSION COOKIE CREATED (I.E. USER JUST SUCCESSFULLY LOGGED IN)
+        // [CASE] POST-AUTHENTICATION HTTPONLY SESSION COOKIE CREATED (I.E. USER JUST SUCCESSFULLY LOGGED IN)
         if (doesHttpOnlyCookieExist(drupalSessionCookieName)) {
           // SET USER STATUS TO LOGGED IN
           isUserLoggedIn = true;
