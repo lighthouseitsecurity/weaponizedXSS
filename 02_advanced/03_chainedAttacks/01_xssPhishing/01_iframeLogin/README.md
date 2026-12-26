@@ -1,6 +1,6 @@
 # [UNAUTHN] iframe Login
 
-<p align="justify">This particularly devastating variant of XSS phishing loads the affected web application's login screen and hijacks its authentication logic. This is possible to achieve via (usually unauthenticated) XSS, if the affected web application's login page is "frameable" by the origin application (i.e. by itself).<p>
+<p align="justify">This particularly devastating variant of XSS phishing loads the affected web application's login screen and hijacks its authentication logic. This is possible to achieve via (usually unauthenticated) XSS, if the affected web application's login page is <a href="https://github.com/lighthouseitsecurity/weaponizedXSS/tree/main/02_advanced/02_clickjacking/01_isCurrentPageFrameable">"frameable"</a> by the origin application (i.e. by itself).<p>
 
 <p align="justify">To further increase the likelihood of successful exploitation, additional steps can be performed (where applicable) to make the attack appear as a completely legitimate request:<p>
 
